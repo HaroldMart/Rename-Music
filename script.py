@@ -1,9 +1,12 @@
 import os as system
 import music_tag as tags
+from dotenv import load_dotenv;
 # import shutil 
 # import pandas as pd
 
-work_folder = system.getenv('FOLDER')
+# work_folder = system.getenv('FOLDER')
+load_dotenv()
+work_folder = system.environ['FOLDER'] #
 
 # class Dir:
 #     def __init__(self, name : str, folder : str, path : str) -> None:
